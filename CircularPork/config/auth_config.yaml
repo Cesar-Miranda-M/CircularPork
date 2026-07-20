@@ -1,0 +1,38 @@
+# CircularPork — Configuración de autenticación
+# -----------------------------------------------
+# IMPORTANTE: Las contraseñas están hasheadas con bcrypt.
+# Para agregar usuarios nuevos en producción:
+#   1. Genera el hash con: python3 -c "import bcrypt; print(bcrypt.hashpw(b'tu_password', bcrypt.gensalt()).decode())"
+#   2. Agrega la entrada en la sección credentials.usernames
+#   3. Reinicia el dashboard
+#
+# Usuarios demo incluidos:
+#   granjero1 / demo1234      → Granja El Roble (Jalisco, 150 cerdos)
+#   granjero2 / granja2024    → Granja Santa Rosa (Yucatán, 5000 cerdos)
+#   admin_cp  / admin5678     → Administrador CircularPork
+
+credentials:
+  usernames:
+    granjero1:
+      email: granjero1@circularpork.mx
+      name: Juan Pérez López
+      granja: Granja El Roble
+      estado: Jalisco
+      password: "$2b$12$Gpdfg6WcWz191ROU2Dxz5.IU2AfzCmatcLIgoLBPWCHwxKLJ2QJoC"
+    granjero2:
+      email: granjero2@circularpork.mx
+      name: María García Ruiz
+      granja: Granja Santa Rosa
+      estado: Yucatán
+      password: "$2b$12$Wvh24XIfrzX9YllGPxN9WOSyTd.Wx3GnkQOGbGbks8bY3jMAal/eG"
+    admin_cp:
+      email: admin@circularpork.mx
+      name: Administrador CircularPork
+      granja: (Administrador)
+      estado: Ciudad de México
+      password: "$2b$12$ZBDaBgx2/EH2ct55GETjv.EwkdFeOJRgrmr0Uo.dct92dlCTsBcpu"
+
+cookie:
+  expiry_days: 1
+  key: "circularpork_session_key_v34"
+  name: "circularpork_auth"

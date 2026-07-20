@@ -1,0 +1,33 @@
+# CircularPork - dependencias Python
+# Probado con Python 3.10+
+# Instalar: pip install -r requirements.txt
+
+# Core analítico
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+statsmodels>=0.14    # pronóstico SARIMA (pestaña Mis Datos)
+
+# Autenticación y gestión de usuarios
+streamlit-authenticator>=0.4.2
+pyyaml>=6.0
+bcrypt>=4.0
+PyYAML>=6.0          # lectura de credenciales de usuario
+streamlit-authenticator>=0.4  # autenticación con usuario/contraseña
+
+# Análisis de sensibilidad (anti-IC-2)
+SALib>=1.4
+
+# Visualización - notebooks
+matplotlib>=3.7
+seaborn>=0.12
+
+# Visualización - dashboard
+streamlit>=1.30
+plotly>=5.18
+
+# Jupyter (opcional, solo si usas notebooks)
+jupyter>=1.0
+jupytext>=1.15
